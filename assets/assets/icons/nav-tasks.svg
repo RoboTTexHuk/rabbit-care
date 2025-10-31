@@ -1,0 +1,14 @@
+<svg width="32" height="32" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="nav-tasks-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5BC8FF"/>
+      <stop offset="100%" stop-color="#38E1AE"/>
+    </linearGradient>
+  </defs>
+  <!-- Checklist icon -->
+  <rect x="6" y="6" width="20" height="20" rx="2" fill="none" stroke="url(#nav-tasks-grad)" stroke-width="2"/>
+  <path d="M 10,12 L 12,14 L 16,10" fill="none" stroke="url(#nav-tasks-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="10" y1="18" x2="22" y2="18" stroke="url(#nav-tasks-grad)" stroke-width="2" stroke-linecap="round"/>
+  <line x1="10" y1="23" x2="18" y2="23" stroke="url(#nav-tasks-grad)" stroke-width="2" stroke-linecap="round"/>
+</svg>
+

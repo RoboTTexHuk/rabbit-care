@@ -1,0 +1,15 @@
+<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="weight-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38E1AE"/>
+      <stop offset="100%" stop-color="#5BC8FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Scale platform -->
+  <rect x="8" y="32" width="32" height="4" rx="2" fill="url(#weight-grad)" stroke="#111" stroke-width="1.5"/>
+  <!-- Scale dial -->
+  <circle cx="24" cy="20" r="12" fill="none" stroke="url(#weight-grad)" stroke-width="3"/>
+  <line x1="24" y1="20" x2="24" y2="12" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="24" cy="20" r="2" fill="#111"/>
+</svg>
+

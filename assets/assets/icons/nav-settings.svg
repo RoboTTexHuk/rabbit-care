@@ -1,0 +1,14 @@
+<svg width="32" height="32" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="nav-settings-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8884FF"/>
+      <stop offset="100%" stop-color="#5BC8FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Gear/Settings icon -->
+  <circle cx="16" cy="16" r="4" fill="none" stroke="url(#nav-settings-grad)" stroke-width="2"/>
+  <path d="M 16,6 L 17,10 L 15,10 Z M 16,26 L 17,22 L 15,22 Z M 6,16 L 10,17 L 10,15 Z M 26,16 L 22,17 L 22,15 Z" 
+        fill="url(#nav-settings-grad)"/>
+  <circle cx="16" cy="16" r="8" fill="none" stroke="url(#nav-settings-grad)" stroke-width="1.5" stroke-dasharray="2,3"/>
+</svg>
+

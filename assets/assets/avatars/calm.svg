@@ -1,0 +1,20 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g-calm" cx="30%" cy="30%">
+      <stop offset="0%" stop-color="#5BC8FF"/>
+      <stop offset="100%" stop-color="#A0D8FF"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#g-calm)" rx="80"/>
+  <!-- Calm eyes -->
+  <circle cx="180" cy="220" r="30" fill="#111"/>
+  <circle cx="332" cy="220" r="30" fill="#111"/>
+  <circle cx="188" cy="212" r="10" fill="#fff" opacity="0.7"/>
+  <circle cx="340" cy="212" r="10" fill="#fff" opacity="0.7"/>
+  <!-- Gentle smile -->
+  <path d="M 180,340 Q 256,360 332,340" stroke="#111" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <!-- Relaxed ears -->
+  <ellipse cx="110" cy="140" rx="38" ry="75" fill="#5BC8FF" opacity="0.6"/>
+  <ellipse cx="402" cy="140" rx="38" ry="75" fill="#5BC8FF" opacity="0.6"/>
+</svg>
+

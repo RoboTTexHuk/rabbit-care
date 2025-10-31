@@ -1,0 +1,18 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g-tired" cx="30%" cy="30%">
+      <stop offset="0%" stop-color="#B0B0B0"/>
+      <stop offset="100%" stop-color="#D0D0D0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#g-tired)" rx="80"/>
+  <!-- Tired eyes (half-closed) -->
+  <ellipse cx="180" cy="230" rx="30" ry="15" fill="#111"/>
+  <ellipse cx="332" cy="230" rx="30" ry="15" fill="#111"/>
+  <!-- Neutral mouth -->
+  <line x1="200" y1="360" x2="312" y2="360" stroke="#111" stroke-width="14" stroke-linecap="round"/>
+  <!-- Droopy ears -->
+  <ellipse cx="120" cy="180" rx="35" ry="70" fill="#B0B0B0" opacity="0.5" transform="rotate(20 120 180)"/>
+  <ellipse cx="392" cy="180" rx="35" ry="70" fill="#B0B0B0" opacity="0.5" transform="rotate(-20 392 180)"/>
+</svg>
+

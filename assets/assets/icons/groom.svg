@@ -1,0 +1,19 @@
+<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="groom-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5E3AFF"/>
+      <stop offset="100%" stop-color="#8884FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Brush -->
+  <rect x="8" y="28" width="12" height="16" rx="2" fill="url(#groom-grad)" stroke="#111" stroke-width="1.5"/>
+  <rect x="10" y="12" width="8" height="18" fill="#8884FF" stroke="#111" stroke-width="1.5"/>
+  <!-- Brush bristles -->
+  <line x1="11" y1="28" x2="11" y2="42" stroke="#fff" stroke-width="1" opacity="0.6"/>
+  <line x1="14" y1="28" x2="14" y2="42" stroke="#fff" stroke-width="1" opacity="0.6"/>
+  <line x1="17" y1="28" x2="17" y2="42" stroke="#fff" stroke-width="1" opacity="0.6"/>
+  <!-- Stars -->
+  <path d="M 32,12 L 33,16 L 37,17 L 33,18 L 32,22 L 31,18 L 27,17 L 31,16 Z" fill="url(#groom-grad)"/>
+  <path d="M 36,28 L 37,31 L 40,32 L 37,33 L 36,36 L 35,33 L 32,32 L 35,31 Z" fill="url(#groom-grad)"/>
+</svg>
+

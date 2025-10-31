@@ -1,0 +1,21 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g-energetic" cx="30%" cy="30%">
+      <stop offset="0%" stop-color="#FF7A1A"/>
+      <stop offset="100%" stop-color="#FF9D57"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#g-energetic)" rx="80"/>
+  <!-- Wide excited eyes -->
+  <circle cx="180" cy="200" r="40" fill="#111"/>
+  <circle cx="332" cy="200" r="40" fill="#111"/>
+  <circle cx="192" cy="190" r="15" fill="#fff" opacity="0.9"/>
+  <circle cx="344" cy="190" r="15" fill="#fff" opacity="0.9"/>
+  <!-- Big smile -->
+  <ellipse cx="256" cy="350" rx="100" ry="40" fill="#111"/>
+  <ellipse cx="256" cy="340" rx="90" ry="30" fill="#FF7A1A"/>
+  <!-- Energetic ears up -->
+  <ellipse cx="90" cy="80" rx="35" ry="90" fill="#FF7A1A" opacity="0.8"/>
+  <ellipse cx="422" cy="80" rx="35" ry="90" fill="#FF7A1A" opacity="0.8"/>
+</svg>
+

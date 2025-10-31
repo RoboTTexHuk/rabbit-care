@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Rabbyt Road — Rabbit Care Assistant</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="toast-container" class="toast-container"></div>
+    <div id="confirm-modal" class="modal hidden">
+      <div class="modal-backdrop"></div>
+      <div class="modal-content">
+        <div class="modal-icon">⚠️</div>
+        <h2 id="modal-title" class="modal-title">Confirm</h2>
+        <p id="modal-message" class="modal-message">Are you sure?</p>
+        <div class="modal-actions">
+          <button id="modal-cancel" class="btn btn-cancel">Cancel</button>
+          <button id="modal-confirm" class="btn-delete">Delete</button>
+        </div>
+      </div>
+    </div>
+    <main id="pages" class="pages">
+      <section id="page-dashboard" class="page active" aria-labelledby="h-dashboard">
+        <header class="page-header">
+          <h1 id="h-dashboard">Dashboard</h1>
+        </header>
+        <div class="content">
+          <div class="glass-card" id="dashboard-hero">
+            <div class="hero-left">
+              <img id="avatar-img" alt="Mood avatar" src="./assets/avatars/happy.png" />
+            </div>
+            <div class="hero-right">
+              <div id="score-ring" class="score-ring" aria-label="Care level"></div>
+              <div class="mood-line"><span id="mood-label">happy</span> • <span id="streak-label">0-day streak</span></div>
+            </div>
+          </div>
+          <section class="glass-card" id="today-tasks">
+            <h2>Today</h2>
+            <ul id="today-task-list" class="task-list"></ul>
+          </section>
+        </div>
+      </section>
+
+      <section id="page-calendar" class="page" aria-labelledby="h-calendar">
+        <header class="page-header">
+          <h1 id="h-calendar">Calendar</h1>
+        </header>
+        <div class="content calendar-content">
+          <div class="glass-card calendar-controls">
+            <div class="view-switcher">
+              <button class="view-btn active" data-view="week">Week</button>
+              <button class="view-btn" data-view="month">Month</button>
+            </div>
+            <div class="period-nav">
+              <button id="btn-prev" class="nav-btn">←</button>
+              <span id="period-label" class="period-label">Current Week</span>
+              <button id="btn-next" class="nav-btn">→</button>
+            </div>
+          </div>
+          <div class="calendar-scroll-area">
+            <div id="calendar-grid" class="calendar-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="page-pets" class="page" aria-labelledby="h-pets">
+        <header class="page-header">
+          <h1 id="h-pets">Pets</h1>
+        </header>
+        <div class="content pets-content">
+          <div class="glass-card pets-header">
+            <button id="btn-add-pet" class="btn-add-pet">
+              <span class="plus-icon">+</span>
+              <span>Add New Rabbit</span>
+            </button>
+          </div>
+          <div class="pets-scroll-area">
+            <div id="pets-list" class="pets-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="page-add-pet" class="page" aria-labelledby="h-add-pet">
+        <header class="page-header">
+          <h1 id="h-add-pet">Add Rabbit</h1>
+        </header>
+        <div class="content add-pet-content">
+          <div class="glass-card">
+            <form id="add-pet-form" class="add-pet-form">
+              <div class="form-group">
+                <label class="photo-upload">
+                  <input type="file" id="pet-photo" accept="image/*" hidden />
+                  <div id="photo-preview" class="photo-preview">
+                    <span class="photo-placeholder">📷<br>Tap to add photo</span>
+                  </div>
+                </label>
+              </div>
+              
+              <div class="form-group">
+                <label>Name *</label>
+                <input type="text" id="pet-name" placeholder="Rabbyt" required />
+              </div>
+              
+              <div class="form-group">
+                <label>Breed</label>
+                <input type="text" id="pet-breed" placeholder="Holland Lop" />
+              </div>
+              
+              <div class="form-group">
+                <label>Birth Date</label>
+                <input type="date" id="pet-birth" />
+              </div>
+              
+              <div class="form-group">
+                <label>Weight (grams)</label>
+                <input type="number" id="pet-weight" placeholder="1200" inputmode="numeric" />
+              </div>
+              
+              <div class="form-actions">
+                <button type="button" id="btn-cancel-pet" class="btn btn-cancel">Cancel</button>
+                <button type="submit" class="btn-save">Save Rabbit</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="page-pet-details" class="page" aria-labelledby="h-pet-details">
+        <header class="page-header">
+          <h1 id="h-pet-details">Rabbit Details</h1>
+        </header>
+        <div class="content pet-details-content">
+          <div class="glass-card">
+            <form id="edit-pet-form" class="add-pet-form">
+              <div class="form-group">
+                <label class="photo-upload">
+                  <input type="file" id="edit-pet-photo" accept="image/*" hidden />
+                  <div id="edit-photo-preview" class="photo-preview">
+                    <span class="photo-placeholder">📷<br>Tap to change photo</span>
+                  </div>
+                </label>
+              </div>
+              
+              <div class="form-group">
+                <label>Name *</label>
+                <input type="text" id="edit-pet-name" placeholder="Rabbyt" required />
+              </div>
+              
+              <div class="form-group">
+                <label>Breed</label>
+                <input type="text" id="edit-pet-breed" placeholder="Holland Lop" />
+              </div>
+              
+              <div class="form-group">
+                <label>Birth Date</label>
+                <input type="date" id="edit-pet-birth" />
+              </div>
+              
+              <div class="form-group">
+                <label>Weight (grams)</label>
+                <input type="number" id="edit-pet-weight" placeholder="1200" inputmode="numeric" />
+              </div>
+              
+              <div class="form-actions">
+                <button type="button" id="btn-delete-pet" class="btn btn-delete">Delete</button>
+                <button type="submit" class="btn-save">Save Changes</button>
+              </div>
+              
+              <button type="button" id="btn-back-pets" class="btn btn-cancel" style="margin-top:8px">Back to Pets</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="page-statistics" class="page" aria-labelledby="h-statistics">
+        <header class="page-header">
+          <h1 id="h-statistics">Statistics</h1>
+        </header>
+        <div class="content statistics-content">
+          <!-- Block 1: Total Weight Over Time -->
+          <div class="glass-card stat-block">
+            <h2 class="stat-title">Total Weight Over Time</h2>
+            <canvas id="weight-chart-total"></canvas>
+            <p class="stat-description">Combined weight of all rabbits</p>
+          </div>
+
+          <!-- Block 2: Individual Rabbit Weight -->
+          <div class="glass-card stat-block">
+            <h2 class="stat-title">Individual Rabbit Weight</h2>
+            <canvas id="weight-chart-individual"></canvas>
+            <p class="stat-description">Weight tracking per rabbit</p>
+          </div>
+
+          <!-- Block 3: Task Completion Statistics -->
+          <div class="glass-card stat-block">
+            <h2 class="stat-title">Task Completion Statistics</h2>
+            <canvas id="task-completion-chart"></canvas>
+            <p class="stat-description">Completion rate by task type (last 30 days)</p>
+          </div>
+
+          <!-- Block 4: Care Score Trend -->
+          <div class="glass-card stat-block">
+            <h2 class="stat-title">Care Score Trend</h2>
+            <canvas id="care-score-chart"></canvas>
+            <p class="stat-description">Daily care score over time</p>
+          </div>
+
+          <!-- Block 5: Activity Calendar -->
+          <div class="glass-card stat-block">
+            <h2 class="stat-title">Activity Calendar</h2>
+            <div id="activity-calendar" class="activity-calendar"></div>
+            <p class="stat-description">Last 30 days of care activity</p>
+          </div>
+
+          <!-- Block 6: Streak Statistics -->
+          <div class="glass-card stat-block">
+            <h2 class="stat-title">Streak Statistics</h2>
+            <div class="streak-stats">
+              <div class="streak-current">
+                <div class="streak-value" id="current-streak">0</div>
+                <div class="streak-label">Current Streak</div>
+              </div>
+              <div class="streak-max">
+                <div class="streak-value" id="max-streak">0</div>
+                <div class="streak-label">Max Streak</div>
+              </div>
+            </div>
+            <canvas id="streak-chart"></canvas>
+          </div>
+
+          <!-- Block 7: Mood Distribution -->
+          <div class="glass-card stat-block">
+            <h2 class="stat-title">Mood Distribution</h2>
+            <canvas id="mood-distribution-chart"></canvas>
+            <p class="stat-description">Mood distribution over last 30 days</p>
+          </div>
+
+          <!-- Block 8: Task Completion Rate Over Time -->
+          <div class="glass-card stat-block">
+            <h2 class="stat-title">Task Completion Rate</h2>
+            <canvas id="task-rate-chart"></canvas>
+            <p class="stat-description">Daily task completion trends</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <div class="bottom-bar">
+      <input type="date" id="date-selector" class="date-input" />
+      <button id="btn-save" class="btn-save">Save Progress</button>
+    </div>
+
+    <nav class="tabbar" aria-label="Main navigation">
+      <a href="#/dashboard" data-route="dashboard" class="tab active" aria-label="Dashboard">
+        <img src="./assets/icons/nav-dashboard.svg" alt="" class="tab-icon" />
+        <span class="tab-label">Dashboard</span>
+      </a>
+      <a href="#/calendar" data-route="calendar" class="tab" aria-label="Calendar">
+        <img src="./assets/icons/calendar.svg" alt="" class="tab-icon" />
+        <span class="tab-label">Calendar</span>
+      </a>
+      <a href="#/pets" data-route="pets" class="tab" aria-label="Pets">
+        <span class="tab-icon" style="font-size:24px">🐰</span>
+        <span class="tab-label">Pets</span>
+      </a>
+      <a href="#/statistics" data-route="statistics" class="tab" aria-label="Statistics">
+        <span class="tab-icon" style="font-size:24px">📊</span>
+        <span class="tab-label">Stats</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- CDNs -->
+  <script src="https://unpkg.com/localforage@1.10.0/dist/localforage.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/minisearch@6.3.0/dist/umd/index.min.js"></script>
+
+  <!-- App (bundled) -->
+  <script src="./js/bundle.js"></script>
+  
+</body>
+</html>
+

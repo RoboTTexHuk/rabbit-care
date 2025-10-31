@@ -1,0 +1,14 @@
+<svg width="32" height="32" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="nav-tips-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5E3AFF"/>
+      <stop offset="100%" stop-color="#FF7A1A"/>
+    </linearGradient>
+  </defs>
+  <!-- Light bulb / tips icon -->
+  <circle cx="16" cy="12" r="6" fill="none" stroke="url(#nav-tips-grad)" stroke-width="2"/>
+  <path d="M 13,18 L 13,22 L 19,22 L 19,18" fill="none" stroke="url(#nav-tips-grad)" stroke-width="2" stroke-linecap="round"/>
+  <line x1="14" y1="24" x2="18" y2="24" stroke="url(#nav-tips-grad)" stroke-width="2" stroke-linecap="round"/>
+  <line x1="16" y1="4" x2="16" y2="6" stroke="url(#nav-tips-grad)" stroke-width="2" stroke-linecap="round"/>
+</svg>
+
